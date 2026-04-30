@@ -1,0 +1,11 @@
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\bin\Debug\JogoVelha.exe.config
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\bin\Debug\JogoVelha.exe
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\bin\Debug\JogoVelha.pdb
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\obj\Debug\JogoVelha.csproj.AssemblyReference.cache
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\obj\Debug\JogoVelha.Form1.resources
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\obj\Debug\JogoVelha.Properties.Resources.resources
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\obj\Debug\JogoVelha.csproj.GenerateResource.cache
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\obj\Debug\JogoVelha.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\obj\Debug\JogoVelha.exe
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\obj\Debug\JogoVelha.pdb
+C:\Users\Aluno\Desktop\JogoVelha\JogoVelha\obj\Debug\JogoVelha.exe.config
